@@ -1,548 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dadu Nagalingeswara Reddy — Backend Engineer</title>
-
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dadu Nagalingeswara Reddy — Java Backend Developer</title>
+<meta name="description" content="Portfolio of Dadu Nagalingeswara Reddy, Java Backend Developer skilled in Java, Spring Boot, REST APIs, SQL and Python. B.Tech CSE 2026, Hyderabad. Immediate joiner.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0f172a;color:#e2e8f0;line-height:1.65}
+a{color:#38bdf8;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:980px;margin:0 auto;padding:32px 20px 64px}
+header{padding:56px 0 28px;border-bottom:1px solid #1e293b}
+h1{font-size:clamp(2rem,5vw,3.2rem);margin:0 0 8px;line-height:1.15}
+.headline{font-size:1.25rem;color:#7dd3fc;margin:0 0 14px}
+.meta{color:#cbd5e1}.badge{display:inline-block;background:#14532d;color:#bbf7d0;padding:4px 12px;border-radius:999px;font-weight:600;margin-left:8px}
+nav{display:flex;flex-wrap:wrap;gap:16px;margin-top:20px}
+section{padding:30px 0;border-bottom:1px solid #1e293b}h2{font-size:1.6rem;margin:0 0 16px;color:#f8fafc}h3{margin:0 0 6px;color:#f1f5f9}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:#111c33;border:1px solid #1e293b;border-radius:14px;padding:18px}
+.card p{margin:6px 0;color:#cbd5e1}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.tags li{background:#1e293b;padding:6px 12px;border-radius:999px}
+ul{padding-left:20px}li{margin:6px 0}.note{color:#94a3b8;font-style:italic}
+.contact li{margin:8px 0;word-break:break-word}footer{padding-top:24px;color:#94a3b8}
+</style>
 </head>
-
 <body>
-
-  <main>
-
-    <!-- #SIDEBAR -->
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="DADU NAGALINGESWARA REDDY" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="DADU NAGALINGESWARA REDDY" style="font-size: 20px">DADU NAGALINGESWARA <br>REDDY</h1>
-
-          <p class="title">Backend Engineer (SDE-1)</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-              <a href="mailto:nagalingeswarareddy9@gmail.com" class="contact-link">nagalingeswarareddy9@gmail.com</a>
-            </div>
-          </li>
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-              <a href="tel:+919515303921" class="contact-link">+91 9515303921</a>
-            </div>
-          </li>
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-              <time datetime="2005-06-28">28 June, 2005</time>
-            </div>
-          </li>
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-              <address>Tirupati, India</address>
-            </div>
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://github.com/Nagalingeswarareddy6" class="social-link" target="_blank" rel="noopener noreferrer">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://linkedin.com/in/nagalingeswarareddy" class="social-link" target="_blank" rel="noopener noreferrer">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://x.com/Lingeswar77142" class="social-link" target="_blank" rel="noopener noreferrer">
-              <ion-icon name="logo-twitter"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.instagram.com/naga_lingeswara_reddy/" class="social-link" target="_blank" rel="noopener noreferrer">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-    <!-- #main-content -->
-    <div class="main-content">
-
-      <!-- #NAVBAR -->
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-      <!-- #ABOUT -->
-      <article class="about active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            I'm a Backend Engineer from India with a B.Tech in Computer Science and Engineering (2026, CGPA 8.3/10),
-            building Java and Spring Boot backend services and RESTful APIs backed by SQL databases. I'm strong in data
-            structures, algorithms, OOP, and SOLID principles, with a bias for ownership and shipping.
-          </p>
-
-          <p>
-            Through two internships in quality assurance and software testing, I've tested REST endpoints, validated
-            JSON request and response behaviour, written SQL queries to verify data integrity, and taken part in
-            debugging, root-cause analysis, and code reviews. I'm comfortable with Git, unit testing, and AI-assisted
-            coding tools, and eager to own features end to end in a fast-moving startup.
-          </p>
-        </section>
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What I'm doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Backend development icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Backend development</h4>
-                <p class="service-item-text">
-                  Building RESTful APIs and backend services in Java and Spring Boot, with CRUD operations, validation,
-                  authentication, and exception handling, using OOP and SOLID design.
-                </p>
-              </div>
-            </li>
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="Database icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Database design</h4>
-                <p class="service-item-text">
-                  Designing schemas in MySQL and PostgreSQL, with indexing, joins, transactions, and query
-                  optimization.
-                </p>
-              </div>
-            </li>
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg" alt="Testing icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">API testing &amp; quality</h4>
-                <p class="service-item-text">
-                  Testing REST endpoints with Postman, validating JSON behaviour, writing unit tests, and tracking
-                  defects through to resolution.
-                </p>
-              </div>
-            </li>
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="Learning icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">AI-assisted development</h4>
-                <p class="service-item-text">
-                  Shipping faster with Cursor, Claude Code, and GitHub Copilot, while building familiarity with Docker,
-                  CI/CD concepts, AWS, and Linux.
-                </p>
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-      <!-- #RESUME -->
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Mohan Babu University, Tirupati</h4>
-              <span>2022 — 2026</span>
-              <p class="timeline-text">
-                Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering — CGPA 8.3/10.
-              </p>
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-            <h3 class="h3">Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Quality Assurance (QA) Intern</h4>
-              <span>Jan 2026 — Apr 2026</span>
-              <p class="timeline-text">
-                Performed API testing on REST endpoints, validated JSON request/response behaviour, and diagnosed
-                defects across development and testing environments.
-              </p>
-              <p class="timeline-text">
-                Participated in debugging, root-cause analysis, and code reviews, and collaborated with developers to
-                verify fixes and improve code quality.
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Software Testing Intern</h4>
-              <span>Mar 2025 — Jul 2025</span>
-              <p class="timeline-text">
-                Executed functional, regression, and integration testing, tracked defects to resolution, and
-                maintained accurate test documentation.
-              </p>
-              <p class="timeline-text">
-                Wrote SQL queries to validate data integrity, supported unit testing, and worked in an Agile team
-                environment.
-              </p>
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="code-slash-outline"></ion-icon>
-            </div>
-            <h3 class="h3">Projects</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Java Spring Boot REST API with Database Integration</h4>
-              <span>2026</span>
-              <p class="timeline-text">
-                Built a Java/Spring Boot backend exposing RESTful APIs with CRUD operations, request validation,
-                authentication, and exception handling, backed by a MySQL database with indexed schema design and
-                optimized SQL joins.
-              </p>
-              <p class="timeline-text">
-                Applied OOP and SOLID principles using collections and interfaces, wrote unit tests, profiled and
-                resolved slow queries, and used Git for version control.
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Task Management Web Application with Authentication</h4>
-              <span>2026</span>
-              <p class="timeline-text">
-                Built a task management application with Java backend services, user authentication, task creation,
-                status updates, and filtering, backed by a SQL database.
-              </p>
-              <p class="timeline-text">
-                Implemented CRUD APIs, added input validation and exception handling, and integrated third-party APIs
-                to keep data flowing across components.
-              </p>
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">Technical skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Programming</h5>
-              </div>
-              <p class="timeline-text">Java, Python, JavaScript, SQL</p>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Backend &amp; Frameworks</h5>
-              </div>
-              <p class="timeline-text">Spring Boot, RESTful APIs, JSON, API Integration, Object-Oriented Design, SOLID Principles, Collections, Exception Handling</p>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Databases</h5>
-              </div>
-              <p class="timeline-text">MySQL, PostgreSQL, Schema Design, Indexing, Joins, Transactions, CRUD Operations, Query Optimization</p>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Core CS</h5>
-              </div>
-              <p class="timeline-text">Data Structures, Algorithms, Time &amp; Space Complexity, Problem-Solving</p>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Testing &amp; Tools</h5>
-              </div>
-              <p class="timeline-text">Unit Testing, JUnit Concepts, Git, GitHub, Postman, VS Code</p>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">AI-Assisted Development</h5>
-              </div>
-              <p class="timeline-text">Cursor, Claude Code, GitHub Copilot, Prompt Engineering</p>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Cloud &amp; DevOps</h5>
-              </div>
-              <p class="timeline-text">Docker, CI/CD Concepts, AWS, Linux, Agile</p>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-      <!-- #PORTFOLIO -->
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Backend</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-              <div class="select-value" data-selecct-value>Select category</div>
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Backend</button>
-              </li>
-
-            </ul>
-
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item active" data-filter-item data-category="backend">
-              <a href="https://github.com/Nagalingeswarareddy6" target="_blank" rel="noopener noreferrer">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/project-1.jpg" alt="Java Spring Boot REST API" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Java Spring Boot REST API with Database Integration</h3>
-                <p class="project-category">Backend</p>
-
-              </a>
-            </li>
-
-            <li class="project-item active" data-filter-item data-category="backend">
-              <a href="https://github.com/Nagalingeswarareddy6" target="_blank" rel="noopener noreferrer">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/project-2.png" alt="Task management web application" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Task Management Web Application with Authentication</h3>
-                <p class="project-category">Backend</p>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-      <!-- #CONTACT -->
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps?q=Tirupati,Andhra%20Pradesh&output=embed"
-              width="400" height="300" loading="lazy"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-
-          </form>
-
-        </section>
-
-      </article>
-
-    </div>
-
-  </main>
-
-  <script src="./assets/js/script.js"></script>
-
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+<div class="wrap">
+<header>
+<h1>Dadu Nagalingeswara Reddy</h1>
+<p class="headline">Java Backend Developer | Java · Spring Boot · REST APIs · SQL · Python</p>
+<p class="meta">📍 Hyderabad, Telangana, India · 🎓 B.Tech CSE, Class of 2026 <span class="badge">Immediate Joiner</span></p>
+<nav>
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am a Java Backend Developer and a B.Tech Computer Science and Engineering graduate from the Class of 2026 at Mohan Babu, with a CGPA of 8.3. Based in Hyderabad, Telangana, India, I build backend applications and REST APIs with Java and Spring Boot, work with SQL databases, and use Python for automation. Through internships spanning database support, software testing, artificial intelligence, anti-money laundering, and IT support, I have developed a practical understanding of software systems and support workflows. I am an immediate joiner actively seeking backend and software development opportunities.</p>
+</section>
+
+<section id="skills">
+<h2>Technical Skills</h2>
+<ul class="tags">
+<li>Java</li><li>Spring Boot</li><li>REST APIs</li><li>SQL</li><li>Python</li><li>MongoDB</li><li>AWS</li><li>Git</li><li>GitHub</li><li>Backend Development</li><li>Database Support</li><li>Software Testing</li><li>Automation</li><li>IT Support</li>
+</ul>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<article class="card"><h3>Spring Boot REST API</h3><p>A backend application built with Java and Spring Boot, exposing RESTful endpoints with a structured, layered architecture.</p><p><strong>Tech:</strong> Java, Spring Boot, REST APIs, SQL</p></article>
+<article class="card"><h3>Task Management with Authentication</h3><p>A task management application with user authentication and task operations, designed around secure access and clean API design.</p><p><strong>Tech:</strong> Java, Spring Boot, REST APIs, SQL</p></article>
+<article class="card"><h3>Python Automation</h3><p>Python scripts and utilities that automate repetitive tasks and streamline everyday workflows.</p><p><strong>Tech:</strong> Python</p></article>
+</div>
+</section>
+
+<section id="experience">
+<h2>Internship Experience</h2>
+<div class="grid">
+<article class="card"><h3>Kyndryl</h3><p>Database Support Internship</p></article>
+<article class="card"><h3>Software Testing Intern</h3><p>Software Testing Internship</p></article>
+<article class="card"><h3>IIIT Hyderabad</h3><p>Artificial Intelligence Internship</p><p>May–July 2025</p></article>
+<article class="card"><h3>Grant Thornton</h3><p>Anti-Money Laundering (AML) Internship</p></article>
+<article class="card"><h3>Teradata</h3><p>IT Support Internship</p></article>
+</div>
+<p class="note">Some of these were virtual internships/training experiences, and a few overlapped in time.</p>
+</section>
+
+<section id="certifications">
+<h2>Certifications</h2>
+<ul>
+<li>Oracle Java Certification</li>
+<li>AWS Cloud Foundations</li>
+<li>MongoDB Associate</li>
+<li>Data Analyst Certification</li>
+<li>KraftPixel</li>
+</ul>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<ul>
+<li><strong>B.Tech, Computer Science and Engineering</strong> — Mohan Babu, Class of 2026 · CGPA: 8.3</li>
+<li><strong>Narayana</strong> — previous education</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<ul class="contact">
+<li>✉️ Email: <a href="mailto:nagalingeswarareddy9@gmail.com">nagalingeswarareddy9@gmail.com</a></li>
+<li>📞 Phone: <a href="tel:+919515303921">+91-9515303921</a></li>
+<li>💼 LinkedIn: <a href="https://www.linkedin.com/in/nagalingeswarareddy">linkedin.com/in/nagalingeswarareddy</a></li>
+<li>🐙 GitHub: <a href="https://github.com/Nagalingeswarareddy6">github.com/Nagalingeswarareddy6</a></li>
+<li>🌐 Portfolio: <a href="https://portfolio-nine-iota-31.vercel.app/">portfolio-nine-iota-31.vercel.app</a></li>
+<li>📍 Location: Hyderabad, Telangana, India</li>
+</ul>
+<p><strong>Open to backend and software development opportunities — immediate joiner.</strong></p>
+</section>
+
+<footer>© Dadu Nagalingeswara Reddy</footer>
+</div>
 </body>
-
 </html>
